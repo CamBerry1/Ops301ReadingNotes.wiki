@@ -8,7 +8,7 @@ A network port is a specific number used to identify which protocol or service i
 <br></br>
 2. What does a port scanner send to a port to check the current status?
 <br></br>
-
+A TCP or USP packet
 <br></br>
 3. When a port scanner sends a request to connect, what are the three possible responses? Describe them.
 <br></br>
