@@ -1,5 +1,5 @@
 ## Why this topic relates to the module
-
+Running dedicated servers is a crucial role as a network administrator. Using servers allows an easier way to control the network from a single point, instead of configuring endpoints one by one. Windows Server comes with many useful tools to manage large networks.
 ***
 ## Questions / Prompts
 1. What is a server, and how is it different from a regular computer? How would you describe this difference to a friend who doesn't know much about computers?
